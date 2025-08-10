@@ -1,0 +1,5 @@
+OrderID,Customer,Product,Quantity,Price,OrderDate
+1,Acme Ltd,Window Frame,10,250,2024-11-01
+2,BuildCo,Glass Panel,5,150,2024-11-02
+3,HomeFix,Door Handle,20,15,2024-11-03
+4,Acme Ltd,Window Lock,15,12,2024-11-04
